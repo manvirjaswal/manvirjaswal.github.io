@@ -265,7 +265,6 @@ footer { margin-top: 28px; }
     <p class="role">Number theory<br>Toronto, Canada</p>
     <nav>
       <a href="#about" class="on">About</a>
-      <a href="#highlight">Selected</a>
       <a href="#selected">Papers</a>
       <a href="#faq">FAQ</a>
     </nav>
@@ -285,21 +284,78 @@ footer { margin-top: 28px; }
         especially AI safety. More in the <a href="#faq">FAQ</a> below.</p>
     </section>
 
-    <section id="highlight">
-      <h2>Selected</h2>
+    <section id="selected">
+      <h2>Papers</h2>
+
+      <article class="paper" id="p43">
+        <div class="num"><span class="when">5 Dec 2026</span></div>
+        <div>
+          <a class="ttl" href="papers/largest-prime-factor/"><span class="eyebrow">The largest prime factor of <i>a</i><sup><i>n</i></sup> − <i>b</i><sup><i>n</i></sup></span> <span class="big words">exceeds <i>n</i><sup>3/2 − ε</sup> for almost all <i>n</i></span></a>
+          <p class="sum">Erdős conjectured in 1965 that the largest prime factor of 2<sup><i>n</i></sup> − 1, divided by <i>n</i>, tends to infinity, and Stewart proved it for every <i>a</i><sup><i>n</i></sup> − <i>b</i><sup><i>n</i></sup>, with a bound of the form <i>n</i><sup>1 + o(1)</sup>. Bounds by a larger power of <i>n</i> were known only under the generalized Riemann hypothesis, forms of the <i>abc</i> conjecture, or a hypothesis on Fermat quotients. Here the exponent 3/2 − ε is proved unconditionally for almost all <i>n</i>, from a bound for Fermat quotients on average.</p>
+          <div class="links"><a href="https://doi.org/10.5281/zenodo.24883720">Paper</a></div>
+          <details class="abs"><summary>Abstract</summary><p>Let a &gt; b ≥ 1 be integers and 0 &lt; ε &lt; 1/2. We prove unconditionally that the largest prime factor of aⁿ − bⁿ is at least n^(3/2 − ε) for all n ≤ x outside a set of O(x^(1 − ε) log log x) integers, and for all primes n ≤ x outside a set of O(x^(1 − ε)) primes, with implied constants independent of a, b and ε. Erdős conjectured that the largest prime factor of 2ⁿ − 1, divided by n, tends to infinity, and Stewart proved it. The unconditional bounds known before were of the form n^(1 + o(1)); for 2ⁿ − 1 and almost all n, Murata and Pomerance obtained n^(4/3)/log log n under the generalized Riemann hypothesis. The new input is a bound for Fermat quotients on average: for a positive rational number r ≠ 1 of height H, the exponent of p in r^(p − 1) − 1 is O(√p log H) on average over the primes p of a dyadic interval, while the known bounds for a single prime are p^(1 − o(1)). It is proved with an interpolation determinant that every prime of the interval with a large exponent divides to a high power, following recent work of Matsusaka and Bachmann.</p></details>
+        </div>
+      </article>
+      <article class="paper" id="p33">
+        <div class="num"><span class="when">28 Nov 2026</span></div>
+        <div>
+          <a class="ttl" href="papers/zilber-pink-y13/"><span class="eyebrow">The Zilber–Pink conjecture for</span> <span class="big words">curves in <i>Y</i>(1)<sup>3</sup></span></a>
+          <p class="sum">Pila proved the Zilber–Pink conjecture for curves in <i>Y</i>(1)<sup>3</sup> that are not defined over ℚ̄, and Habegger and Pila proved it over ℚ̄ for two of the three kinds of special curve. What was left is a conjecture of Daw, Orr and Papas about triples of pairwise isogenous elliptic curves. It is proved here.</p>
+          <div class="links"><a href="https://doi.org/10.5281/zenodo.24619054">Paper</a></div>
+          <details class="abs"><summary>Abstract</summary><p>We prove the Zilber–Pink conjecture for curves in Y(1)³. By known results it reduces to a conjecture of Daw, Orr and Papas, that an irreducible curve over Q̄ in Y(1)³, not contained in a proper special subvariety, has only finitely many points whose coordinates are j-invariants of pairwise isogenous elliptic curves. We prove this conjecture by the G-function method, which bounds the height of every such point polynomially in its degree. The obstacle is the places of supersingular reduction, where the period equations involve a trace that changes with the place. Pairing each period equation with its Frobenius conjugate, as in OpenAI&#x27;s preprint on curves in 𝒜₂, eliminates the place-dependent trace.</p></details>
+        </div>
+      </article>
       <article class="paper" id="p19">
         <div class="num"><span class="when">11 Nov 2026</span></div>
         <div>
           <a class="ttl" href="papers/effective-ao/"><span class="eyebrow">An effective</span> <span class="big words">André–Oort theorem for Shimura varieties</span></a>
-          <p class="sum">We prove an effective André–Oort theorem for every Shimura variety, with bounds polynomial in the degree of the subvariety and that of its field of definition.</p>
+          <p class="sum">The André–Oort conjecture is a theorem, by Tsimerman for 𝒜<sub><i>g</i></sub> and by Pila, Shankar and Tsimerman for every Shimura variety, but the proof does not bound the maximal special subvarieties of a given subvariety <i>Z</i> effectively in terms of <i>Z</i>. Here they are bounded for every Shimura variety, polynomially in the degree of <i>Z</i> and of its field of definition, and in Mumford's moduli spaces of abelian varieties an algorithm lists them.</p>
           <div class="links"><span class="tag">Submitted</span><a href="https://doi.org/10.5281/zenodo.24136437">Paper</a><a href="https://doi.org/10.5281/zenodo.24136430">Programs and data</a></div>
           <details class="abs"><summary>Abstract</summary><p>We prove an effective André–Oort theorem for every Shimura variety. Let Z be a subvariety defined over a number field. For every special subvariety maximal in Z we bound its degree, and the discriminant and level invariant that Klingler and Yafaev attach to it, by effectively computable constants, polynomial in the degree of Z and that of its field of definition. The proof follows Edixhoven, Klingler, Ullmo and Yafaev through Hecke correspondences. For the discriminant and level bounds, a zero-free half-plane for one Dedekind zeta function suffices in place of the generalized Riemann hypothesis, and Cureton and Thorner prove such a half-plane for every number field. In Mumford&#x27;s moduli spaces of abelian varieties an algorithm lists the special subvarieties maximal in Z from equations for its closure.</p></details>
         </div>
       </article>
-    </section>
-
-    <section id="selected">
-      <h2>Papers</h2>
+      <article class="paper" id="p25">
+        <div class="num"><span class="when">24 Nov 2026</span></div>
+        <div>
+          <a class="ttl" href="papers/scalene-triangles-every-denominator/"><span class="eyebrow">Orbit closures of scalene rational triangles:</span> <span class="big words">every denominator</span></a>
+          <p class="sum">Delecroix and Rüth determined by computer, for every scalene rational triangle with angles <i>p<sub>i</sub></i>π/<i>N</i> and <i>N</i> ≤ 58, whether the GL(2,ℝ)-orbit of its unfolding is dense in its ambient stratum, and conjectured that the exceptions they found are the only ones for every <i>N</i>. The conjecture is proved here for triangles.</p>
+          <div class="links"><a href="https://doi.org/10.5281/zenodo.24434358">Paper and Supplement</a><a href="https://doi.org/10.5281/zenodo.24434356">Programs and data</a></div>
+          <details class="abs"><summary>Abstract</summary><p>Delecroix and Rüth conjectured that, apart from an explicit list, the unfoldings of rational triangles and quadrilaterals without a reflection symmetry have dense GL(2,ℝ)-orbits in their ambient strata, and proved this for the triangles with angles pᵢπ/N and N ≤ 58. We prove the conjecture for triangles. If a scalene rational triangle is not on their list of three infinite families and nine triangles, the orbit closure of its unfolding is the connected component of its stratum when N is odd, and the locus of holonomy double covers of a connected component of a stratum of quadratic differentials when N is even. With the first paper of this series, it follows that the orbit is not dense in that locus for the triangles on the list, except possibly for the triangle with angles (3π/20, π/5, 13π/20). Most of the proof concerns subgroups of the units modulo N; parts of it, including all of N ≤ 58, are computer-assisted.</p></details>
+          <p class="also">Related: <a href="https://doi.org/10.5281/zenodo.24434354">rank one and prime denominators</a>, 24 Nov 2026 · <a href="https://doi.org/10.5281/zenodo.24434365">generic quadrilaterals</a>, 24 Nov 2026 · <a href="https://doi.org/10.5281/zenodo.24452738">polygons with five or more sides</a>, 24 Nov 2026 · <a href="https://doi.org/10.5281/zenodo.24223593">obtuse lattice triangles</a>, 14 Nov 2026</p>
+        </div>
+      </article>
+      <article class="paper" id="p31">
+        <div class="num"><span class="when">25 Nov 2026</span></div>
+        <div>
+          <a class="ttl" href="papers/z-totally-real/"><span class="eyebrow">Diophantine definitions of</span> <span class="big words">ℤ in totally real fields from rank-one elliptic curves</span></a>
+          <p class="sum">ℤ is Diophantine in ℚ (Glazer and collaborators, from OpenAI's proof; Bhargava and Burungale) and, by Sun, in ℚ(√2), ℚ(√3) and ℚ(√6). This paper carries Sun's construction to totally real fields, among them every layer of the cyclotomic ℤ<sub>2</sub>-extension of ℚ and infinitely many real quadratic fields. Its main step is a height bound, proved over every totally real field.</p>
+          <div class="links"><a href="https://doi.org/10.5281/zenodo.24531540">Paper</a><a href="https://doi.org/10.5281/zenodo.24520749">Programs and data</a></div>
+          <details class="abs"><summary>Abstract</summary><p>Let K be a totally real number field, let E: y² = x³ − Ax be one of four explicit elliptic curves over a real quadratic field F ⊈ K, and put L = KF. We prove that if E(L) has rank one and torsion in E[2], and 2E(L) ⊆ E(F), then ℤ is Diophantine in K, with 25 unknowns, so Hilbert&#x27;s tenth problem over K has a negative answer. For a suitable curve these conditions hold for every layer of the cyclotomic ℤ₂-extension of ℚ, for infinitely many real quadratic fields and for some further fields of degree at most 8. The construction is Z.-W. Sun&#x27;s, from his proofs for ℚ(√2), ℚ(√3) and ℚ(√6), except that our predicate excluding poles of odd order uses the congruent-number twists of our earlier proof for ℚ. Its main step is a height bound on a q-adic tube of a quaternionic Shimura curve. We prove it over every totally real field by Sun&#x27;s method, with a scalar cochain over K, a comparison with Shimura curves over K in every degree and, when √3 ∈ K, a second tube prime.</p></details>
+          <p class="also">Related: <a href="https://doi.org/10.5281/zenodo.24619052">every real quadratic field</a>, 28 Nov 2026 · <a href="https://doi.org/10.5281/zenodo.24674014">every totally real cubic field</a>, 30 Nov 2026 · <a href="https://doi.org/10.5281/zenodo.24135589">ℤ in ℚ through congruent-number twists</a>, 11 Nov 2026</p>
+        </div>
+      </article>
+      <article class="paper" id="p06">
+        <div class="num"><span class="when">2 Oct 2026</span></div>
+        <div>
+          <a class="ttl" href="papers/x3-y3-zn/"><span class="eyebrow">The generalized Fermat equation</span> <span class="big eq"><i>x</i><sup>3</sup> + <i>y</i><sup>3</sup> = <i>z<sup>n</sup></i></span></a>
+          <p class="sum">Chen and Siksek proved that <span class="eq"><i>x</i><sup>3</sup> + <i>y</i><sup>3</sup> = <i>z<sup>n</sup></i></span> has no solution in coprime nonzero integers for 3 ≤ <i>n</i> ≤ 10<sup>9</sup>, and Freitas for the larger primes <i>n</i> ≡ 2 (mod 3). For primes <i>n</i> ≡ 1 (mod 3) the solution <span class="eq">1<sup>3</sup> + 2<sup>3</sup> = 3<sup>2</sup></span> stood in the way: modulo <i>n</i>, Kraus's Frey curve of any solution has the representation of the Frey curve of this one, up to a quadratic twist. A Frey motive of rank three over ℚ(√−3) tells the two apart at 3, and there is no solution for any <i>n</i> ≥ 3, nor for <span class="eq"><i>x</i><sup>3</sup> + <i>y</i><sup>3</sup> = 3<i>z<sup>n</sup></i></span>.</p>
+          <div class="links"><a href="https://doi.org/10.5281/zenodo.23096423">Paper and Supplement</a><a href="https://doi.org/10.5281/zenodo.23096421">Programs and data</a></div>
+          <details class="abs"><summary>Abstract</summary><p>We prove that the equations x³ + y³ = zⁿ and x³ + y³ = 3zⁿ have no solution in coprime nonzero integers for any n ≥ 3. For the first equation the open cases were prime exponents p ≡ 1 (mod 3) above 10⁹ outside a set of congruence classes treated by Chen and Siksek; in these cases the solution 1³ + 2³ = 3² blocks the modular method. We replace Kraus&#x27;s Frey curve by a hypergeometric motive of rank three over K = Q(√−3), whose parameter at a solution is 3-adically close enough to a point of maximally unipotent monodromy for inertia at √−3 to act unipotently; the parameter of 1³ + 2³ = 3² is not. By a theorem of Calegari, Emerton and Gee, the mod p representation of the fiber, twisted by a cubic character, is the reduction of a member of a compatible system of minimal ramification, and we show that the member at a prime above 3 is irreducible and ordinary at √−3. Ramification and unconditional discriminant bounds show that its reductions have trivial semisimplification, and as the Galois group of the maximal pro-3 extension of K unramified outside √−3 is generated by one inertia group, the member stabilizes its ordinary line, a contradiction. For x³ + y³ = 3zⁿ the same argument also works at the primes p ≡ 2 (mod 3), which are inert in K, and Frey curves and descents treat the remaining exponents.</p></details>
+          <p class="also">Related: <a href="https://doi.org/10.5281/zenodo.23088578">x² + y³ = zⁿ</a>, 1 Oct 2026 · <a href="https://doi.org/10.5281/zenodo.23149237">x⁵ + y³ = zᵖ</a>, 4 Oct 2026 · <a href="https://doi.org/10.5281/zenodo.23753739">xᵖ + yᵖ = z⁵</a>, 29 Oct 2026 · <a href="https://doi.org/10.5281/zenodo.23149241">x¹¹ + y¹¹ = z⁵</a>, 4 Oct 2026 · <a href="https://doi.org/10.5281/zenodo.22983878">x² + y⁵ = z⁷</a>, 27 Sep 2026 · <a href="https://doi.org/10.5281/zenodo.23004659">x² + y⁵ = z⁹</a>, 28 Sep 2026 · <a href="https://doi.org/10.5281/zenodo.22949748">x⁵ + y³ = z⁷</a>, 25 Sep 2026 · <a href="https://doi.org/10.5281/zenodo.23055669">seven small equations</a>, 30 Sep 2026</p>
+        </div>
+      </article>
+      <article class="paper" id="p12">
+        <div class="num"><span class="when">17 Oct 2026</span></div>
+        <div>
+          <a class="ttl" href="papers/z2z4-rank-6/"><span class="eyebrow">Infinitely many elliptic curves with</span> <span class="big words">torsion ℤ/2ℤ × ℤ/4ℤ and rank at least six</span></a>
+          <p class="sum">Dujella's list of open problems asks whether infinitely many elliptic curves over ℚ with torsion ℤ/2ℤ × ℤ/4ℤ have rank at least 6. They do. The largest rank known to occur infinitely often was 5, due to Eroshkin, which is also the bound that the heuristic of Park, Poonen, Voight and Wood suggests for this torsion. The curves are the fibers of a family of Dujella and Peral over the rational points of a curve of genus one and rank one.</p>
+          <div class="links"><a href="https://doi.org/10.5281/zenodo.23437117">Paper</a><a href="https://doi.org/10.5281/zenodo.23437115">Programs and data</a><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-10-28-000013&amp;version=1">Lean formalization</a></div>
+          <details class="abs"><summary>Abstract</summary><p>We show that there are infinitely many elliptic curves over ℚ with torsion subgroup ℤ/2ℤ × ℤ/4ℤ and rank at least 6, answering the case ℤ/2ℤ × ℤ/4ℤ of Problem 2.6 in Dujella's list of open problems. The largest rank previously known to occur infinitely often with this torsion was 5, due to Eroshkin. The curves are fibers of a one-parameter family of Dujella and Peral, which has rank 6 over the function field of an elliptic curve of rank one. The heuristic of Park, Poonen, Voight and Wood predicts that only finitely many curves with this torsion have rank greater than 5.</p></details>
+          <p class="also">Related: <a href="https://doi.org/10.5281/zenodo.23364156">ℤ/2ℤ × ℤ/6ℤ and rank 4</a>, 14 Oct 2026 · <a href="https://doi.org/10.5281/zenodo.23735796">ℤ/6ℤ and generic rank four</a>, 28 Oct 2026</p>
+        </div>
+      </article>
+      <details class="all" id="more">
+        <summary><span class="m">More papers</span><span class="l">Show less</span></summary>
 
       <article class="paper" id="p38">
         <div class="num"><span class="when">30 Nov 2026</span></div>
@@ -310,17 +366,6 @@ footer { margin-top: 28px; }
           <details class="abs"><summary>Abstract</summary><p>We prove that ℤ is Diophantine in every totally real cubic field and in its Galois closure, so that Hilbert&#x27;s tenth problem over these fields has a negative answer. The same holds for every totally real Galois extension of ℚ with group A₄ or S₄, and so for every totally real quartic field with group A₄ or S₄. For each such Galois field K we run Sun&#x27;s construction on a curve y² = x³ − Ax of ℤ[i]-rank one over P and over KP, where P = ℚ(ζ₈), or P = ℚ(i, √17) when √2 ∈ K. Fixed prime factors of A remove the Selmer classes that do not come from P; the others are prime values of three affine forms, for which we prove an asymptotic formula over P with Frobenius classes in any finite Galois extension.</p></details>
         </div>
       </article>
-
-      <article class="paper" id="p32">
-        <div class="num"><span class="when">28 Nov 2026</span></div>
-        <div>
-          <a class="ttl" href="papers/rh-dedekind-cubic/"><span class="eyebrow">The Riemann hypothesis for</span> <span class="big words">the Dedekind zeta function of a non-abelian cubic field</span></a>
-          <p class="sum">We prove the Riemann hypothesis for the Dedekind zeta function of the non-abelian totally real cubic field of discriminant 148. The proof runs Alpöge's argument for Dirichlet <i>L</i>-functions over a CM field containing the Galois closure.</p>
-          <div class="links"><a href="https://doi.org/10.5281/zenodo.24637250">Paper</a><a href="https://doi.org/10.5281/zenodo.24637246">Programs and data</a></div>
-          <details class="abs"><summary>Abstract</summary><p>We prove the Riemann hypothesis for the Dedekind zeta function of the non-abelian totally real cubic field of discriminant 148; equivalently, for the Hecke L-function of a cubic ray class character of ℚ(√37). The proof runs Alpöge&#x27;s argument for Dirichlet L-functions over a CM field containing the Galois closure, so that its sum over primes involves this L-function. Our argument for this field is not formalized; it rests on the public Lean rewriting of Alpöge&#x27;s proof by Sernau and colleagues, the main conjecture for totally real fields at odd primes, proved by Wiles, and Brumer–Stark over ℤ, proved by Dasgupta, Kakde, Silliman and Wang.</p></details>
-        </div>
-      </article>
-
       <article class="paper" id="p34">
         <div class="num"><span class="when">28 Nov 2026</span></div>
         <div>
@@ -330,27 +375,15 @@ footer { margin-top: 28px; }
           <details class="abs"><summary>Abstract</summary><p>We prove that ℤ is Diophantine in every real quadratic field, so that Hilbert&#x27;s tenth problem over each of them has a negative answer; for ℚ(√2), ℚ(√3) and ℚ(√6) this is due to Sun. We let the curve in Sun&#x27;s construction vary with the field. For each odd squarefree d &gt; 1 we build a curve y² = x³ − Ax over ℚ(ζ₈) of ℤ[i]-rank one whose twist by d has rank zero, from prime elements in a linear pattern found with Kai&#x27;s estimates, so that the rank stays one over ℚ(ζ₈, √d). Run on such a curve, Sun&#x27;s construction proves that ℤ is Diophantine in a totally real Galois field K with √3 ∉ K and K ∩ ℚ(ζ₈) = ℚ whenever the rank is one over K(ζ₈) as well, with conditions on torsion and quadratic characters; this gives ℚ(√(2d)) and, for d ≠ 3, ℚ(√d). With two marked primes the same descents give ℚ(√(5a), √(13b)) for positive odd squarefree a and b prime to 65.</p></details>
         </div>
       </article>
-
-      <article class="paper" id="p33">
+      <article class="paper" id="p32">
         <div class="num"><span class="when">28 Nov 2026</span></div>
         <div>
-          <a class="ttl" href="papers/zilber-pink-y13/"><span class="eyebrow">The Zilber–Pink conjecture for</span> <span class="big words">curves in <i>Y</i>(1)<sup>3</sup></span></a>
-          <p class="sum">We prove the Zilber–Pink conjecture for curves in <i>Y</i>(1)<sup>3</sup>. By known results it reduces to a conjecture of Daw, Orr and Papas, which we prove by the <i>G</i>-function method.</p>
-          <div class="links"><a href="https://doi.org/10.5281/zenodo.24619054">Paper</a></div>
-          <details class="abs"><summary>Abstract</summary><p>We prove the Zilber–Pink conjecture for curves in Y(1)³. By known results it reduces to a conjecture of Daw, Orr and Papas, that an irreducible curve over Q̄ in Y(1)³, not contained in a proper special subvariety, has only finitely many points whose coordinates are j-invariants of pairwise isogenous elliptic curves. We prove this conjecture by the G-function method, which bounds the height of every such point polynomially in its degree. The obstacle is the places of supersingular reduction, where the period equations involve a trace that changes with the place. Pairing each period equation with its Frobenius conjugate, as in OpenAI&#x27;s preprint on curves in 𝒜₂, eliminates the place-dependent trace.</p></details>
+          <a class="ttl" href="papers/rh-dedekind-cubic/"><span class="eyebrow">The Riemann hypothesis for</span> <span class="big words">the Dedekind zeta function of a non-abelian cubic field</span></a>
+          <p class="sum">We prove the Riemann hypothesis for the Dedekind zeta function of the non-abelian totally real cubic field of discriminant 148. The proof runs Alpöge's argument for Dirichlet <i>L</i>-functions over a CM field containing the Galois closure.</p>
+          <div class="links"><a href="https://doi.org/10.5281/zenodo.24637250">Paper</a><a href="https://doi.org/10.5281/zenodo.24637246">Programs and data</a></div>
+          <details class="abs"><summary>Abstract</summary><p>We prove the Riemann hypothesis for the Dedekind zeta function of the non-abelian totally real cubic field of discriminant 148; equivalently, for the Hecke L-function of a cubic ray class character of ℚ(√37). The proof runs Alpöge&#x27;s argument for Dirichlet L-functions over a CM field containing the Galois closure, so that its sum over primes involves this L-function. Our argument for this field is not formalized; it rests on the public Lean rewriting of Alpöge&#x27;s proof by Sernau and colleagues, the main conjecture for totally real fields at odd primes, proved by Wiles, and Brumer–Stark over ℤ, proved by Dasgupta, Kakde, Silliman and Wang.</p></details>
         </div>
       </article>
-
-      <article class="paper" id="p31">
-        <div class="num"><span class="when">25 Nov 2026</span></div>
-        <div>
-          <a class="ttl" href="papers/z-totally-real/"><span class="eyebrow">Diophantine definitions of</span> <span class="big words">ℤ in totally real fields from rank-one elliptic curves</span></a>
-          <p class="sum">We prove that ℤ is Diophantine in a totally real field <i>K</i> if one of four explicit elliptic curves has rank one over a quadratic extension of <i>K</i> and two conditions on its points hold. They hold for every layer of the cyclotomic ℤ<sub>2</sub>-extension of ℚ.</p>
-          <div class="links"><a href="https://doi.org/10.5281/zenodo.24531540">Paper</a><a href="https://doi.org/10.5281/zenodo.24520749">Programs and data</a></div>
-          <details class="abs"><summary>Abstract</summary><p>Let K be a totally real number field, let E: y² = x³ − Ax be one of four explicit elliptic curves over a real quadratic field F ⊈ K, and put L = KF. We prove that if E(L) has rank one and torsion in E[2], and 2E(L) ⊆ E(F), then ℤ is Diophantine in K, with 25 unknowns, so Hilbert&#x27;s tenth problem over K has a negative answer. For a suitable curve these conditions hold for every layer of the cyclotomic ℤ₂-extension of ℚ, for infinitely many real quadratic fields and for some further fields of degree at most 8. The construction is Z.-W. Sun&#x27;s, from his proofs for ℚ(√2), ℚ(√3) and ℚ(√6), except that our predicate excluding poles of odd order uses the congruent-number twists of our earlier proof for ℚ. Its main step is a height bound on a q-adic tube of a quaternionic Shimura curve. We prove it over every totally real field by Sun&#x27;s method, with a scalar cochain over K, a comparison with Shimura curves over K in every degree and, when √3 ∈ K, a second tube prime.</p></details>
-        </div>
-      </article>
-
       <article class="paper" id="p30">
         <div class="num"><span class="when">24 Nov 2026</span></div>
         <div>
@@ -360,59 +393,6 @@ footer { margin-top: 28px; }
           <details class="abs"><summary>Abstract</summary><p>Mirzakhani and Wright attach to the angles θ of a rational polygon the orbit closure ℳ(θ) of the unfolding of almost every polygon with these angles. They ask whether, for more than four sides, ℳ(θ) can be anything other than a connected component of a stratum of Abelian differentials or a locus of double covers of a component of a stratum of quadratic differentials. It cannot. For every choice of five or more angles, ℳ(θ) is the component of its stratum if the least common denominator k of the angles divided by π is odd, and the locus of holonomy double covers of the component of its quadratic stratum if k is even. When some s of the angles sum to (s − 1)π, Apisa and Aygun treat this case by a different method; our proof does not depend on theirs. We read the rank of ℳ(θ) off characters of the deck rotation of the unfolding and induct on the number of sides by colliding two vertices; where no collision applies, arithmetic modulo k takes its place. We also extend Mirzakhani and Wright's nonvanishing of the second fundamental form from triangles to every number of sides.</p></details>
         </div>
       </article>
-
-      <article class="paper" id="p25">
-        <div class="num"><span class="when">24 Nov 2026</span></div>
-        <div>
-          <a class="ttl" href="papers/scalene-triangles-every-denominator/"><span class="eyebrow">Orbit closures of scalene rational triangles:</span> <span class="big words">every denominator</span></a>
-          <p class="sum">Delecroix and Rüth conjectured that, apart from an explicit list, the unfoldings of rational triangles and quadrilaterals without a reflection symmetry have dense GL(2,ℝ)-orbits in their ambient strata. We prove the conjecture for triangles.</p>
-          <div class="links"><a href="https://doi.org/10.5281/zenodo.24434358">Paper and Supplement</a><a href="https://doi.org/10.5281/zenodo.24434356">Programs and data</a></div>
-          <details class="abs"><summary>Abstract</summary><p>Delecroix and Rüth conjectured that, apart from an explicit list, the unfoldings of rational triangles and quadrilaterals without a reflection symmetry have dense GL(2,ℝ)-orbits in their ambient strata, and proved this for the triangles with angles pᵢπ/N and N ≤ 58. We prove the conjecture for triangles. If a scalene rational triangle is not on their list of three infinite families and nine triangles, the orbit closure of its unfolding is the connected component of its stratum when N is odd, and the locus of holonomy double covers of a connected component of a stratum of quadratic differentials when N is even. With the first paper of this series, it follows that the orbit is not dense in that locus for the triangles on the list, except possibly for the triangle with angles (3π/20, π/5, 13π/20). Most of the proof concerns subgroups of the units modulo N; parts of it, including all of N ≤ 58, are computer-assisted.</p></details>
-        </div>
-      </article>
-
-      <article class="paper" id="p16">
-        <div class="num"><span class="when">8 Nov 2026</span></div>
-        <div>
-          <a class="ttl" href="papers/xns-121/"><span class="eyebrow">The rational points of</span> <span class="big words">the non-split Cartan modular curve of level 121</span></a>
-          <p class="sum">We prove that the modular curve <span class="eq"><i>X</i><sub>ns</sub><sup>+</sup>(121)</span>, of genus 511, has exactly seven rational points, all of them CM. With a theorem of Rouse, Sutherland and Zureick-Brown, this determines the 11-adic images of Galois of non-CM elliptic curves over ℚ.</p>
-          <div class="links"><a href="https://doi.org/10.5281/zenodo.24061906">Paper</a><a href="https://doi.org/10.5281/zenodo.24061904">Programs and data</a></div>
-          <details class="abs"><summary>Abstract</summary><p>We prove that the modular curve X⁺ₙₛ(121) of the normalizer of a non-split Cartan subgroup of level 121, of genus 511, has exactly seven rational points, all of them CM. This is the level 121 case of a conjecture of Rouse, Sutherland and Zureick-Brown, and with their theorem it determines the 11-adic images of Galois of non-CM elliptic curves over ℚ. The Jacobian has rank equal to the genus. At p = 17 and 43 one Hecke block of the Mordell–Weil group has logarithm divisible by p² but p-adic height of valuation one, and a comparison of valuations in the quadratic Chabauty identity then shows that each CM point is the only rational point in its residue disc, with no computation of the local height at p, no basis of the Mordell–Weil group and no equations for the curve. The inputs come from expansions of differentials at CM points and from a formula we prove for intersection numbers of CM divisors of coprime fundamental discriminants under Hecke operators on X⁺ₙₛ(ℓᵉ) (Theorem 1.3).</p></details>
-        </div>
-      </article>
-
-      <article class="paper" id="p13">
-        <div class="num"><span class="when">28 Oct 2026</span></div>
-        <div>
-          <a class="ttl" href="papers/z6-generic-rank-4/"><span class="eyebrow">Elliptic curves with</span> <span class="big words">torsion group ℤ/6ℤ and generic rank four</span></a>
-          <p class="sum">We give an elliptic curve over ℚ(t) with non-constant j-invariant, torsion subgroup ℤ/6ℤ and rank exactly 4; the largest rank previously known was 3, due to Lecacheux. <a href="https://arxiv.org/abs/2611.28977">Dujella and Peral</a> adapt its doubling step to torsion ℤ/5ℤ.</p>
-          <div class="links"><a href="https://doi.org/10.5281/zenodo.23735796">Paper</a><a href="https://doi.org/10.5281/zenodo.23735657">Programs and data</a></div>
-          <details class="abs"><summary>Abstract</summary><p>We give an elliptic curve over ℚ(t) with non-constant j-invariant, torsion subgroup ℤ/6ℤ and Mordell–Weil rank exactly 4. The largest rank previously known for such a curve was 3, due to Lecacheux and reached by several later families. The curve is the pullback of the universal elliptic curve with a point of order 6 along an explicit rational function of degree 16 that is invariant under t ↦ −t and t ↦ 1/t. The upper bound for the rank comes from the specialization criterion of Gusić and Tadić and a 2-descent of a single fiber. The rank splits along the characters of the symmetry group: the curve descends to ℚ((t + 1/t)²), where it and three of its quadratic twists have rank exactly 1. All but finitely many rational fibers have torsion subgroup ℤ/6ℤ and rank at least 4. We also give an explicit family over an elliptic curve of rank two which shows that infinitely many elliptic curves over ℚ have torsion subgroup ℤ/6ℤ and rank at least 5, a bound due to Eroshkin. One member of this family has rank exactly 6. Over ℚ(√2) the same kind of construction gives infinitely many curves with torsion subgroup ℤ/6ℤ and rank at least 6; whether the same holds over ℚ is open.</p></details>
-        </div>
-      </article>
-
-      <article class="paper" id="p12">
-        <div class="num"><span class="when">17 Oct 2026</span></div>
-        <div>
-          <a class="ttl" href="papers/z2z4-rank-6/"><span class="eyebrow">Infinitely many elliptic curves with</span> <span class="big words">torsion ℤ/2ℤ × ℤ/4ℤ and rank at least six</span></a>
-          <p class="sum">We show that there are infinitely many elliptic curves over ℚ with torsion subgroup ℤ/2ℤ × ℤ/4ℤ and rank at least 6, answering a case of Problem 2.6 in Dujella's list of open problems.</p>
-          <div class="links"><a href="https://doi.org/10.5281/zenodo.23437117">Paper</a><a href="https://doi.org/10.5281/zenodo.23437115">Programs and data</a><a href="https://palomar-registry.org/entry?id=PALOMAR-2026-10-28-000013&amp;version=1">Lean formalization</a></div>
-          <details class="abs"><summary>Abstract</summary><p>We show that there are infinitely many elliptic curves over ℚ with torsion subgroup ℤ/2ℤ × ℤ/4ℤ and rank at least 6, answering the case ℤ/2ℤ × ℤ/4ℤ of Problem 2.6 in Dujella's list of open problems. The largest rank previously known to occur infinitely often with this torsion was 5, due to Eroshkin. The curves are fibers of a one-parameter family of Dujella and Peral, which has rank 6 over the function field of an elliptic curve of rank one. The heuristic of Park, Poonen, Voight and Wood predicts that only finitely many curves with this torsion have rank greater than 5.</p></details>
-        </div>
-      </article>
-
-      <article class="paper" id="p06">
-        <div class="num"><span class="when">2 Oct 2026</span></div>
-        <div>
-          <a class="ttl" href="papers/x3-y3-zn/"><span class="eyebrow">The generalized Fermat equation</span> <span class="big eq"><i>x</i><sup>3</sup> + <i>y</i><sup>3</sup> = <i>z<sup>n</sup></i></span></a>
-          <p class="sum">We prove that the equations <span class="eq"><i>x</i><sup>3</sup> + <i>y</i><sup>3</sup> = <i>z<sup>n</sup></i></span> and <span class="eq"><i>x</i><sup>3</sup> + <i>y</i><sup>3</sup> = 3<i>z<sup>n</sup></i></span> have no solution in coprime nonzero integers for any <i>n</i> ≥ 3.</p>
-          <div class="links"><a href="https://doi.org/10.5281/zenodo.23096423">Paper and Supplement</a><a href="https://doi.org/10.5281/zenodo.23096421">Programs and data</a></div>
-          <details class="abs"><summary>Abstract</summary><p>We prove that the equations x³ + y³ = zⁿ and x³ + y³ = 3zⁿ have no solution in coprime nonzero integers for any n ≥ 3. For the first equation the open cases were prime exponents p ≡ 1 (mod 3) above 10⁹ outside a set of congruence classes treated by Chen and Siksek; in these cases the solution 1³ + 2³ = 3² blocks the modular method. We replace Kraus&#x27;s Frey curve by a hypergeometric motive of rank three over K = Q(√−3), whose parameter at a solution is 3-adically close enough to a point of maximally unipotent monodromy for inertia at √−3 to act unipotently; the parameter of 1³ + 2³ = 3² is not. By a theorem of Calegari, Emerton and Gee, the mod p representation of the fiber, twisted by a cubic character, is the reduction of a member of a compatible system of minimal ramification, and we show that the member at a prime above 3 is irreducible and ordinary at √−3. Ramification and unconditional discriminant bounds show that its reductions have trivial semisimplification, and as the Galois group of the maximal pro-3 extension of K unramified outside √−3 is generated by one inertia group, the member stabilizes its ordinary line, a contradiction. For x³ + y³ = 3zⁿ the same argument also works at the primes p ≡ 2 (mod 3), which are inert in K, and Frey curves and descents treat the remaining exponents.</p></details>
-        </div>
-      </article>
-      <details class="all" id="more">
-        <summary><span class="m">Show more</span><span class="l">Show less</span></summary>
-
       <article class="paper" id="p29">
         <div class="num"><span class="when">24 Nov 2026</span></div>
         <div>
@@ -422,7 +402,6 @@ footer { margin-top: 28px; }
           <details class="abs"><summary>Abstract</summary><p>Delecroix and Rüth conjectured that their lists of admissible and reduced rational triangle and quadrilateral types whose unfoldings do not have dense orbits in their ambient strata are complete, and they proved this for quadrilaterals with angles 2πaᵢ/N when N ≤ 32. We prove the conjecture for quadrilaterals, for the generic quadrilateral with given angles. For every admissible and reduced type outside their seven quadrilateral exceptions, the orbit closure of the unfolding of the generic member is a connected component of a stratum of Abelian differentials if N is odd or N ≡ 2 (mod 4), and the locus of holonomy double covers of a component of a stratum of quadratic differentials if 4 divides N. The proof reads the rank of the orbit closure off a set of characters of the deck rotation of the unfolding, a cyclic cover of the sphere. Mirzakhani and Wright's rules, as extended for triangles in the two earlier papers of this series, constrain this set, and two further inputs bring in the orbit closures of triangles: the collision of two vertices, through Mirzakhani and Wright's boundary theorem, and symmetric members of the family of cyclic covers, which cover unfoldings of triangles. Parts of the proof, including a census up to N = 1000, are computer-assisted.</p></details>
         </div>
       </article>
-
       <article class="paper" id="p27">
         <div class="num"><span class="when">21 Nov 2026</span></div>
         <div>
@@ -432,7 +411,6 @@ footer { margin-top: 28px; }
           <details class="abs"><summary>Abstract</summary><p>A reader's guide to L. Alpöge's Lean 4 formalization, announced on 20 November 2026, of the Riemann hypothesis for ζ and for every Dirichlet L-function. It states in ordinary notation the five theorems of the archive's Main.lean, then follows the chain of declarations behind them. The chain runs through the reduction to an inequality that excludes zeros to the right of 1/2, the analytic argument through ramp sums and Landau's theorem on windows, the origin of that inequality, and a bound for Tate–Shafarevich groups of Tate twists. The guide compares the classical inputs with their archive forms and sets Alpöge's twenty dated steps against the chain. The theorems and their proofs are Alpöge's, and the guide is a reading of his archive. A. Sutherland has compiled the archive and reports that Lean's kernel and two independent kernels accept it.</p></details>
         </div>
       </article>
-
       <article class="paper" id="p26">
         <div class="num"><span class="when">20 Nov 2026</span></div>
         <div>
@@ -442,7 +420,6 @@ footer { margin-top: 28px; }
           <details class="abs"><summary>Abstract</summary><p>Alpöge, Buckmaster and Coiculescu have constructed smooth odd initial data on 𝕋³ whose solutions of the incompressible Euler equations blow up in finite time. Running their construction without oddness, with the singularity carried by a fluid particle, we show that data whose solutions blow up in arbitrarily short time are dense among smooth divergence-free fields in L^∞, H¹ and C^α, 0 &lt; α &lt; 5/6. The same holds inside classes of fields invariant under a finite group of isometries of 𝕋³, such as the Taylor–Green and Kida classes, with blow-up at the same time along a whole orbit. The Euler equations are not well posed in these topologies, and the result says nothing about instability in C^{1,α} or in Hˢ, s &gt; 5/2. For both our solutions and those of Alpöge, Buckmaster and Coiculescu, the velocity stays continuous up to the blow-up time T in H¹ and in C^α for every 0 &lt; α &lt; 5/6, so the enstrophy converges, while u(T) ∉ C^{5/6}, curl u(T) lies in no Lᵖ with p &gt; 2, and the vorticity on the particle grows faster than (T − t)⁻².</p></details>
         </div>
       </article>
-
       <article class="paper" id="p23">
         <div class="num"><span class="when">24 Nov 2026</span></div>
         <div>
@@ -452,7 +429,6 @@ footer { margin-top: 28px; }
           <details class="abs"><summary>Abstract</summary><p>The unfolding of a rational triangle is a translation surface, and the closure of its GL(2,ℝ)-orbit has a rank, which is one for lattice surfaces. We determine the scalene rational triangles of rank one: besides the known lattice triangles, which form three infinite families and four further triangles, they are the two triangles found by Delecroix and Rüth's computer search, with angles (π/10, 3π/10, 3π/5) and (π/12, π/4, 2π/3), whose unfoldings are Prym eigenforms. We also prove that for a scalene triangle with angles pᵢπ/N, N prime, the orbit closure of the unfolding is a connected component of its stratum. Delecroix and Rüth conjectured that the scalene triangles whose unfoldings do not have dense orbits in their ambient strata form an explicit list. The second theorem proves this for prime denominators, and by the first, every scalene triangle of rank one whose unfolding does not have a dense orbit in its ambient stratum is on their list. The proofs differentiate the holomorphic eigenforms of the unfolding's rotational symmetry along every direction of the orbit closure; at a prime denominator this leaves a statement about subgroups of the units modulo N, proved with character sums, a count of lattice points and a computation.</p></details>
         </div>
       </article>
-
       <article class="paper" id="p21">
         <div class="num"><span class="when">14 Nov 2026</span></div>
         <div>
@@ -462,7 +438,6 @@ footer { margin-top: 28px; }
           <details class="abs"><summary>Abstract</summary><p>A rational triangle is a lattice triangle if the Veech group of its unfolding is a lattice. Answering a question of Hooper, we prove that an obtuse rational triangle is a lattice triangle if and only if its angles are (π/n, π/n, (n − 2)π/n) with n ≥ 5, (π/2k, π/k, (2k − 3)π/2k) with k ≥ 4, or (π/12, π/3, 7π/12). The idea is a first-order test on relative periods. By Möller&#x27;s theorem, on a Veech surface the difference of two zeros of the holomorphic form is torsion in the factor of the Jacobian with real multiplication, and stays torsion along the Teichmüller curve. So certain relative periods vanish along the Teichmüller disc, and on a triangle unfolding their first derivative is an integral over the plane that can be computed in closed form. For obtuse angle at most 2π/3 we determine for every denominator where the criterion of Mirzakhani and Wright is blind, and exclude all but four of the triangles there by relative periods and by cylinders whose moduli or areas cannot occur on a Veech surface. For obtuse angle above 2π/3 the proof uses a theorem of Larsen, Norton and Zykoski. Parts of the proof are computer-assisted.</p></details>
         </div>
       </article>
-
       <article class="paper" id="p20">
         <div class="num"><span class="when">12 Nov 2026</span></div>
         <div>
@@ -472,7 +447,6 @@ footer { margin-top: 28px; }
           <details class="abs"><summary>Abstract</summary><p>Let Λ be a lattice in ℂ, ℘ its Weierstrass function and V its closed Voronoi cell. We show that the maximum of |z²℘(z)| on V is the largest of its values at two half-periods and one vertex of V, using interval arithmetic for a compact set of shapes. We also give, by hand, an upper bound in elementary functions with the same leading term and, for real lattices, the supremum of |t²℘(t)| between 0 and the real half-period. Since x = ℘(z) − b₂/12, this bounds |x(P)|·|z|² at every archimedean place for every point P of an elliptic curve, with z its elliptic logarithm nearest to 0.</p></details>
         </div>
       </article>
-
       <article class="paper" id="p18">
         <div class="num"><span class="when">11 Nov 2026</span></div>
         <div>
@@ -482,7 +456,6 @@ footer { margin-top: 28px; }
           <details class="abs"><summary>Abstract</summary><p>We give a proof of Glazer and collaborators&#x27; theorem that ℤ is Diophantine in ℚ, which builds on OpenAI&#x27;s proof that Hilbert&#x27;s tenth problem over ℚ has a negative answer. Integers are represented by multiples of a point on an elliptic curve of rank one over ℚ(√2). An existential condition on two congruent-number twists forbids poles of odd order at odd primes. A height bound at six rational points, from a quaternionic Shimura curve and Serre&#x27;s conjecture (a theorem of Khare–Wintenberger and Kisin), and a prime pattern from the Green–Tao–Ziegler theorem turn congruences at chosen primes into identities between multiples, and the growth of a Lucas sequence forces integrality. Our contribution is the existence of the rational points that the condition on twists requires: for coprime squarefree integers β &gt; 1 and θ ≥ 1 with β ≡ θ ≡ 1 (mod 8), each a square modulo the primes of the other, there is an integer e such that y² = x³ − e²x and y² = x³ − e²θ²x both have rank one and a rational point with abscissa in β·(ℚ×)². Where Glazer and collaborators use a restricted 2-converse theorem, this rests on published theorems: the genus criterion of Tian, Yuan and Zhang, with Gross–Zagier.</p></details>
         </div>
       </article>
-
       <article class="paper" id="p17">
         <div class="num"><span class="when">8 Nov 2026</span></div>
         <div>
@@ -492,7 +465,15 @@ footer { margin-top: 28px; }
           <details class="abs"><summary>Abstract</summary><p>We prove that the modular curve X⁺ₙₛ(25) of the normalizer of a non-split Cartan subgroup of level 25, of genus 14 and Jacobian rank 14, has exactly nine rational points, all of them CM. This is the level 25 case of a conjecture of Rouse, Sutherland and Zureick-Brown, and with their theorem it determines the 5-adic images of Galois of elliptic curves over ℚ without complex multiplication. A descent by the modular units of the curve, using no information on the Mordell–Weil group, places every rational point in the residue disc of a CM point at the prime 1151. Quadratic Chabauty at 1151, with two correspondences that change only the level structure, then shows that each of these discs holds one rational point. The local term at 5 of these correspondences vanishes, by a formula of Betts and Dogra, because their eigenvalues lie in √5 ℚ, and the height pairing is fixed by the nine CM points alone.</p></details>
         </div>
       </article>
-
+      <article class="paper" id="p16">
+        <div class="num"><span class="when">8 Nov 2026</span></div>
+        <div>
+          <a class="ttl" href="papers/xns-121/"><span class="eyebrow">The rational points of</span> <span class="big words">the non-split Cartan modular curve of level 121</span></a>
+          <p class="sum">We prove that the modular curve <span class="eq"><i>X</i><sub>ns</sub><sup>+</sup>(121)</span>, of genus 511, has exactly seven rational points, all of them CM. With a theorem of Rouse, Sutherland and Zureick-Brown, this determines the 11-adic images of Galois of non-CM elliptic curves over ℚ.</p>
+          <div class="links"><a href="https://doi.org/10.5281/zenodo.24061906">Paper</a><a href="https://doi.org/10.5281/zenodo.24061904">Programs and data</a></div>
+          <details class="abs"><summary>Abstract</summary><p>We prove that the modular curve X⁺ₙₛ(121) of the normalizer of a non-split Cartan subgroup of level 121, of genus 511, has exactly seven rational points, all of them CM. This is the level 121 case of a conjecture of Rouse, Sutherland and Zureick-Brown, and with their theorem it determines the 11-adic images of Galois of non-CM elliptic curves over ℚ. The Jacobian has rank equal to the genus. At p = 17 and 43 one Hecke block of the Mordell–Weil group has logarithm divisible by p² but p-adic height of valuation one, and a comparison of valuations in the quadratic Chabauty identity then shows that each CM point is the only rational point in its residue disc, with no computation of the local height at p, no basis of the Mordell–Weil group and no equations for the curve. The inputs come from expansions of differentials at CM points and from a formula we prove for intersection numbers of CM divisors of coprime fundamental discriminants under Hecke operators on X⁺ₙₛ(ℓᵉ) (Theorem 1.3).</p></details>
+        </div>
+      </article>
       <article class="paper" id="p15">
         <div class="num"><span class="when">6 Nov 2026</span></div>
         <div>
@@ -502,7 +483,6 @@ footer { margin-top: 28px; }
           <details class="abs"><summary>Abstract</summary><p>We prove that every triplet of mutually unbiased bases of ℂ⁶ is equivalent, by a unitary map and a relabeling of the bases and of their vectors, up to phases, to a triplet from Zauner&#x27;s construction. This is Conjecture 1 of Matolcsi, Matszangosz, Varga and Weiner, which we call the Budapest conjecture: up to equivalence, each such triplet lies in exactly one of two cases, the two-parameter family described by Szöllősi or one isolated triplet. The four authors&#x27; Conjecture 2, which they regard as the main conjecture of their paper, holds as well. Cárdenes Wuttig and Tindall have posted a different computer-assisted proof of the Budapest conjecture. We show without a computer that a triplet comes from the construction exactly when it has a unitary symmetry of order three up to a scalar that fixes every vector of one basis up to a phase and permutes the vectors of the other two up to phases; we call such a symmetry a clock, as Sun does for the Fourier family. To show that every triplet has a clock, we follow it through a finite cover of the complex Hadamard matrices of order six up to equivalence by certified balls, along an acyclic directed graph, to a ball near the Fourier family, where its clock is certified. In addition, we determine which pairs of bases lie in a triplet, and we recover that there are no four mutually unbiased bases in ℂ⁶. The proof is computer-assisted and assumes stated hypotheses on the computations (Appendix A).</p></details>
         </div>
       </article>
-
       <article class="paper" id="p14">
         <div class="num"><span class="when">29 Oct 2026</span></div>
         <div>
@@ -512,7 +492,15 @@ footer { margin-top: 28px; }
           <details class="abs"><summary>Abstract</summary><p>We prove that the equation xᵖ + yᵖ = z⁵ has no solution in nonzero coprime integers for every prime p ≥ 13 such that p ≢ 1 (mod 5) and 5 ∤ h⁻(ℚ(ζ₅ₚ)), using results of Chen and Koutsianas (to appear in Algebra &amp; Number Theory) on Darmon&#x27;s Frey surfaces. These conditions hold at 41 primes 13 ≤ p &lt; 1000 and at 2432 primes 13 ≤ p &lt; 10⁵. For every prime p ≥ 7 with p ≢ 1 (mod 5) and 5 ∤ h⁻(ℚ(ζ₅ₚ)) we prove, without these results, that no solution (a, b, c) has 10p ∣ ab. Such solutions are close, at each of 2, 5 and p, to one of the trivial solutions (1, 0, 1), (0, 1, 1), which survive every local test. To exclude such solutions we attach to a solution a curve of genus 2(p − 1) whose Jacobian has multiplication by ℤ[ζ₅, ζₚ + ζₚ⁻¹]. It belongs to a family of quotients, by an involution, of cyclic covers in a hypergeometric family of the kind used in Darmon&#x27;s program. The member of this family at the trivial solution is Y⁵ = Rᵖ − 1, which has complex multiplication, and we compare the 5-adic Tate modules of the two curves one power of 1 − ζ₅ at a time. The obstructions to extending this comparison lie in Selmer groups that vanish when 5 ∤ h⁻(ℚ(ζ₅ₚ)), as in Kummer&#x27;s theorem for regular primes; the local condition at 5 comes from Breuil–Kisin modules over a tamely ramified extension. The generalized Riemann hypothesis is not used.</p></details>
         </div>
       </article>
-
+      <article class="paper" id="p13">
+        <div class="num"><span class="when">28 Oct 2026</span></div>
+        <div>
+          <a class="ttl" href="papers/z6-generic-rank-4/"><span class="eyebrow">Elliptic curves with</span> <span class="big words">torsion group ℤ/6ℤ and generic rank four</span></a>
+          <p class="sum">We give an elliptic curve over ℚ(t) with non-constant j-invariant, torsion subgroup ℤ/6ℤ and rank exactly 4; the largest rank previously known was 3, due to Lecacheux. <a href="https://arxiv.org/abs/2611.28977">Dujella and Peral</a> adapt its doubling step to torsion ℤ/5ℤ.</p>
+          <div class="links"><a href="https://doi.org/10.5281/zenodo.23735796">Paper</a><a href="https://doi.org/10.5281/zenodo.23735657">Programs and data</a></div>
+          <details class="abs"><summary>Abstract</summary><p>We give an elliptic curve over ℚ(t) with non-constant j-invariant, torsion subgroup ℤ/6ℤ and Mordell–Weil rank exactly 4. The largest rank previously known for such a curve was 3, due to Lecacheux and reached by several later families. The curve is the pullback of the universal elliptic curve with a point of order 6 along an explicit rational function of degree 16 that is invariant under t ↦ −t and t ↦ 1/t. The upper bound for the rank comes from the specialization criterion of Gusić and Tadić and a 2-descent of a single fiber. The rank splits along the characters of the symmetry group: the curve descends to ℚ((t + 1/t)²), where it and three of its quadratic twists have rank exactly 1. All but finitely many rational fibers have torsion subgroup ℤ/6ℤ and rank at least 4. We also give an explicit family over an elliptic curve of rank two which shows that infinitely many elliptic curves over ℚ have torsion subgroup ℤ/6ℤ and rank at least 5, a bound due to Eroshkin. One member of this family has rank exactly 6. Over ℚ(√2) the same kind of construction gives infinitely many curves with torsion subgroup ℤ/6ℤ and rank at least 6; whether the same holds over ℚ is open.</p></details>
+        </div>
+      </article>
       <article class="paper" id="p11">
         <div class="num"><span class="when">14 Oct 2026</span></div>
         <div>
@@ -522,7 +510,6 @@ footer { margin-top: 28px; }
           <details class="abs"><summary>Abstract</summary><p>We show that there are infinitely many elliptic curves over ℚ with torsion subgroup ℤ/2ℤ × ℤ/6ℤ and rank at least 4, one more than the largest rank previously known to occur infinitely often with this torsion. The universal elliptic curve with this torsion acquires four independent points over the function field of an explicit elliptic curve of rank one, and Silverman's specialisation theorem gives the family. Three of the points come from quadratic twists by polynomials that become squares on that curve, as in the rank-3 constructions of Dujella and Peral and of Dujella, Kazalicki and Peral. The fourth comes from the twist by the product of two of them; it is pulled back from a quadratic twist of a rational elliptic surface, of which the universal curve is a base change along a double cover of the line. The family is sparse, but it contradicts the prediction of Park, Poonen, Voight and Wood that only finitely many curves with this torsion have rank greater than 3.</p></details>
         </div>
       </article>
-
       <article class="paper" id="p10">
         <div class="num"><span class="when">13 Oct 2026</span></div>
         <div>
@@ -532,7 +519,6 @@ footer { margin-top: 28px; }
           <details class="abs"><summary>Abstract</summary><p>We show that there are no four mutually unbiased bases in ℂ⁶, so that the maximum number of such bases is three, as Zauner conjectured. The proof is computer-assisted and assumes that the processor, compiler and C library of the computer that ran our computation carried out its binary64 (double-precision) arithmetic correctly. The computation carries out the discretization proof of a recent preprint by OpenAI, which has not appeared in a refereed journal; our programs are written from its text, and we prove every statement of the preprint that our proof uses. Four mutually unbiased bases could be taken to consist of the standard basis, the columns of a complex Hadamard matrix divided by √6, and two further bases. Finitely many balls in phase coordinates cover all complex Hadamard matrices of order six up to equivalence, and on each small ball a finite search excludes these two further bases. Every inequality that the programs decide in order to reject a case or to cover a set of matrices is decided in integer arithmetic or in interval arithmetic with outward rounding. The programs, logs and data of the computation are deposited.</p></details>
         </div>
       </article>
-
       <article class="paper" id="p09">
         <div class="num"><span class="when">9 Oct 2026</span></div>
         <div>
@@ -542,7 +528,6 @@ footer { margin-top: 28px; }
           <details class="abs"><summary>Abstract</summary><p>Assume Kimura's explicit bound for real zeros of Dirichlet L-functions (the second part of Theorem 1 of his preprint, Lean-checked according to its author but not refereed), which follows from the hypothesis (H) that L(σ, χ) ≠ 0 for 7/8 &lt; σ &lt; 1 and every real primitive character χ. Then exactly 36 993 853 imaginary quadratic fields have class number at most 3000, and the largest absolute discriminant among them is 2 562 211 723. We also list the imaginary quadratic orders of class number at most 1095, and so the singular moduli of degree at most 1095. Kimura's bound gives h(D) ≥ 3562 for |D| ≥ e^35.0131 by Hecke's integral representation of the Dedekind zeta function, and a sieve in the manner of Watkins, the tabulation of Mosunov and Jacobson and an unconditional computation with binary quadratic forms treat smaller |D|. Hypothesis (H) follows from the generalized Riemann hypothesis and is the real case of the zero-free half-plane Re s &gt; 7/8 announced by OpenAI in October 2026, whose Lean formalization is machine-checked but whose proof has not been refereed. Under (H) the sieve and the tabulation are not needed, h(D) &gt; √|D|/(5 log|D|) for every imaginary quadratic field, and several classifications known only up to one possible exception become complete, among them those of the imaginary quadratic fields with class group of exponent 2, 4 or 8 and of the real quadratic fields of extended Richaud–Degert type with class number 1. Our lists agree with those of Kimura (h ≤ 2000), of Cremona and Sutherland (h ≤ 1000, under the generalized Riemann hypothesis) and of a computation posted on October 8, 2026, in the repository zeta-lab (h ≤ 1500, assuming that L(s, χ_D) ≠ 0 for Re s &gt; 7/8), and with the counts of Garcia, Grenié, Lee and Molteni (h ≤ 2000, under the generalized Riemann hypothesis).</p></details>
         </div>
       </article>
-
       <article class="paper" id="p08">
         <div class="num"><span class="when">4 Oct 2026</span></div>
         <div>
@@ -552,7 +537,6 @@ footer { margin-top: 28px; }
           <details class="abs"><summary>Abstract</summary><p>We prove that x¹¹ + y¹¹ = z⁵ has no solution in nonzero coprime integers, and that for every prime p ≥ 11 the solutions of xᵖ + yᵖ = z⁵ in nonzero coprime integers with xy prime to 10 have xy ≡ −1 (mod 5). To a solution Darmon attaches a Frey abelian surface over Q(√5), a twist of the member at t = xᵖ/z⁵ of a one-parameter family. For p = 11, results of Chen and Koutsianas and of Billerey, Chen, Dieulefait and Freitas leave only the solutions with 10 | xy and 11 ∤ z. For these, t gives a point on a quotient of Darmon&#x27;s modular curve X₀(𝔭), 𝔭 | 11, that is an elliptic curve of rank 1 over Q(√5), and Chabauty&#x27;s method in the restriction of scalars excludes such points. For general p and xy prime to 10, Chen and Koutsianas show that the Frey surface is congruent modulo p, up to a quadratic twist, to one of four surfaces with complex multiplication (or, for p = 19, to one more modular form); we test this congruence at the prime √5. When xy ≡ ±2 (mod 5), the fields cut out by inertia there differ or, in one subcase, a Frobenius trace does. When xy ≡ 1 (mod 5), the reduction at 2 determines the twist, and Frobenius traces exclude the congruence: at an auxiliary prime, and on the special fiber over F₅ that the genus-2 curves defining these surfaces share over a totally ramified extension of Q₅(√5). For 10 | xy, a uniform bound on rational points of order p on abelian surfaces over Q(√5) with real multiplication would exclude this class for large p.</p></details>
         </div>
       </article>
-
       <article class="paper" id="p07">
         <div class="num"><span class="when">4 Oct 2026</span></div>
         <div>
@@ -562,7 +546,6 @@ footer { margin-top: 28px; }
           <details class="abs"><summary>Abstract</summary><p>Let (X, Y, Z) be a primitive solution of x⁵ + y³ = zᵖ with p ≥ 7 prime. Pacetti and Villagra Torcomian attach to it a genus-2 Frey curve whose Jacobian Jₜ, t = −X⁵/Y³, has real multiplication by the integers of Q(√5). In a preprint they show that, if p lies outside an explicit finite set and 𝔭 is a prime above p, the mod-𝔭 representation of Jₜ is reducible, or congruent to a Hilbert newform with complex multiplication, or congruent to the Jacobian at t = −1/8 or t = 9/8, the parameters of 1⁵ + 2³ = 3² and (−3)⁵ + 6³ = (−3)³. Comparing the fields cut out by inertia at √5, we show that this last congruence forces 5 ∤ XYZ and restricts t to eight classes modulo 25, and, by comparing traces of Frobenius at an auxiliary prime, to four classes when p ≥ 17. A congruence multiplies the Weil pairings by a scalar, and by comparing this scalar at 3 and at √5 we show that the congruence cannot occur when 3 | Y and p ≡ 19, 29, 31, 41 (mod 60). Assuming statements of the preprint, we deduce that, for every prime p outside that explicit finite set, there are no solutions in several families of classes, among them those with 3 ∤ XYZ.</p></details>
         </div>
       </article>
-
       <article class="paper" id="p05">
         <div class="num"><span class="when">1 Oct 2026</span></div>
         <div>
@@ -573,7 +556,6 @@ footer { margin-top: 28px; }
           <details class="abs"><summary>Abstract</summary><p>We determine the primitive solutions of x² + y³ = zⁿ for n = 11, 17 and 19 unconditionally; for n = 11 Freitas, Naskręcki and Stoll did so under the generalized Riemann hypothesis (GRH). For n = 25 we do not assume GRH but use a reduction of Freitas and Stoll that is available as a preprint, and for n = 13, 23, 26 and 29 we assume GRH. GRH enters only through the class numbers of eight fields of degree 24 and 30 and four of degree 56. The solutions are the trivial ones, with xyz = 0, and those coming from 3² − 2³ = 1. With earlier work this settles every exponent 6 ≤ n ≤ 36 except 31, under the same conditions. Following Freitas, Naskręcki and Stoll, and Freitas and Stoll for n = 25, we reduce to points over number fields on modular curves or on curves Y² = X⁵ + β. The new step is to find these points by descents that need only the class groups of their fields of definition or of small extensions, mostly along isogenies with kernel μ_ℓ, along 1 − σ for a diamond automorphism σ, and along 1 − ζ₅.</p></details>
         </div>
       </article>
-
       <article class="paper" id="p04">
         <div class="num"><span class="when">30 Sep 2026</span></div>
         <div>
@@ -584,7 +566,6 @@ footer { margin-top: 28px; }
           <details class="abs"><summary>Abstract</summary><p>Version 9 of Grechuk&#x27;s list of open Diophantine equations contains seven equations ax^p+by^q+cz^r=0 with 1/p+1/q+1/r&lt;1 and |a|2^p+|b|2^q+|c|2^r&lt;=60 for which the complete list of primitive solutions was not known. We determine the primitive solutions of all seven: x^5+y^4-2z^2=0, x^5+y^4-3z^2=0, x^5+y^4+3z^2=0, 2x^4-y^4+z^3=0, x^4+3y^3+2z^3=0, x^4+4y^3+z^3=0 and x^4+3y^3+z^3=0. Besides solutions with entries 0 and ±1, the only ones are (11,±29,±538) of x^5+y^4=3z^2 and (±895,-6202,4199) of x^4+3y^3+z^3=0. For the last equation this answers a question of Grechuk; J. Agbanwa has announced a proof in an unpublished manuscript, and ours is by a different method. The proofs combine descent over number fields of small degree with elliptic Chabauty and the Mordell-Weil sieve. For x^4+3y^3+z^3=0 we also use a covering by a curve of genus one over a number field of degree 12, whose Jacobian has unknown rank, and Stoll&#x27;s form of Chabauty&#x27;s method at the prime 2, which uses a Selmer group of a 2-isogeny in place of the Mordell-Weil group. No step assumes the generalized Riemann hypothesis. Programs and data: https://doi.org/10.5281/zenodo.23055561.</p></details>
         </div>
       </article>
-
       <article class="paper" id="p03">
         <div class="num"><span class="when">28 Sep 2026</span></div>
         <div>
@@ -594,7 +575,6 @@ footer { margin-top: 28px; }
           <details class="abs"><summary>Abstract</summary><p>We show that the equation x^2+y^5=z^9 has no solution in coprime nonzero integers. Equivalently, none of the equations x^2+y^5=z^9, x^2+y^9=z^5 and x^5+y^9=z^2 has such a solution. By Edwards&#x27; parametrization of the coprime solutions of a^2+b^3+c^5=0, a solution gives coprime integers u, v at which one of 27 binary forms g_i of degree 20 takes the value -z^3. A 2-adic argument and a descent modulo cubes over number fields of degree at most 10 exclude 22 of the 27 forms and, for each of the other five, determine the values of the factors of g_i up to cubes. These five forms lead to rational points on an elliptic curve over Q, on a curve of genus 2 over Q, and on elliptic curves over Q(5^(1/3)) and over Q(sqrt(-5)). We determine the relevant points by a 2-descent over Q, by elliptic Chabauty over a cubic field together with a Mordell-Weil sieve, by a descent via 3-isogeny over Q(5^(1/3)), and by elliptic Chabauty over Q(sqrt(-5)). No step assumes the generalized Riemann hypothesis. Programs and data: https://doi.org/10.5281/zenodo.23004599.</p></details>
         </div>
       </article>
-
       <article class="paper" id="p02">
         <div class="num"><span class="when">27 Sep 2026</span></div>
         <div>
@@ -604,7 +584,6 @@ footer { margin-top: 28px; }
           <details class="abs"><summary>Abstract</summary><p>We show that the equation x² + y⁵ = z⁷ has no solution in nonzero coprime integers, assuming a classification theorem from Putz&#x27;s thesis, which has not appeared in a refereed journal. Equivalently, none of the equations x² + y⁵ = z⁷, x² + y⁷ = z⁵, x⁵ + y⁷ = z² has a solution in nonzero coprime integers. Putz attaches to a solution an octic algebra, the fibre of a Belyi map of degree 8, and proves that it is always isomorphic to one fixed octic field L₈. We prove unconditionally that no solution has fibre isomorphic to L₈, by a fifth-power descent over a field L₂₄ of degree 24 that Putz introduced, completed by fifth-power residue symbols at five auxiliary primes. We also prove, without assuming the generalized Riemann hypothesis, that L₂₄ has class number 1, using a criterion of Belabas, Diaz y Diaz and Friedman.</p></details>
         </div>
       </article>
-
       <article class="paper" id="p01">
         <div class="num"><span class="when">25 Sep 2026</span></div>
         <div>
@@ -614,6 +593,26 @@ footer { margin-top: 28px; }
           <details class="abs"><summary>Abstract</summary><p>Assuming the classification of Dahmen–Siksek and Putz, we show that X^5+Y^3=Z^7 has no solution in nonzero coprime integers; equivalently, the generalized Fermat equation of signature (3,5,7) has no nontrivial primitive solution in any arrangement of the exponents. By that classification, a solution determines one of seven septic fields: six pure fields Q((3^a·5)^(1/7)), 1 ≤ a ≤ 6, and an exceptional field F. We exclude F by a fifth-power descent over F(√−35), where the equation becomes a norm identity for an explicit element; the identity and the element&#x27;s valuations above 3, 5 and 7 confine it to 125 classes modulo fifth powers, none compatible with its possible fifth-power residue symbols above 11 and 19. For the pure fields we use results from recent preprints on the genus-2 Frey curves of Pacetti and Villagra Torcomian, whose Jacobians have real multiplication by Q(√5). Level lowering shows that their 7-torsion is reducible, giving a rational point on a genus-15 double cover of the genus-8 curve of F_49-lines in the 7-torsion. The Prym variety of this cover contains an abelian surface of rank one, and Chabauty&#x27;s method at 13 confines the point to two explicit rational points, neither coming from a solution. Supplementary data and programs: https://doi.org/10.5281/zenodo.22949369. P. Chocian (arXiv:2609.26996) has proved the same theorem independently, by different methods.</p></details>
         </div>
       </article>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
       <article class="paper" id="r3c">
         <div class="num"><span class="when">Oct 2026</span></div>
@@ -646,7 +645,7 @@ footer { margin-top: 28px; }
       <p>Sure, email me.</p>
     </section>
 
-    <footer>Updated 30 November 2026</footer>
+    <footer>Updated 5 December 2026</footer>
   </main>
 </div>
 <script>
